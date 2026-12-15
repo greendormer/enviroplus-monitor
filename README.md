@@ -10,6 +10,8 @@ Based on the amazing work at [roscoe81/enviro-monitor](https://github.com/roscoe
 1. Run `git clone https://github.com/greendormer/enviroplus-monitor enviroplus-monitor` 
 1. Run `bash enviroplus-monitor/setup.sh`
 
+`setup.sh` adds `dtoverlay=spi0-2cs,no_miso` to `config.txt`. Without it, SPI holds GPIO 9, which the screen needs, and on a Raspberry Pi 5 the service won't start.
+
 You will need Traffic Monitor v0.3.0 or greater to feed data into your TM.
 
 # Config settings for TM
